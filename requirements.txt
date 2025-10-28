@@ -1,0 +1,15 @@
+unstructured[all-docs]
+pillow
+lxml
+chromadb
+tiktoken
+rank_bm25
+langchain
+langchain-community
+langchain-openai
+langchain-core
+python-dotenv
+langchain-cohere
+cohere
+ragas
+datasets

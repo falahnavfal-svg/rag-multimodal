@@ -1,0 +1,14 @@
+# File environment (API Keys)
+.env
+
+# Folder database vektor ChromaDB lokal
+chroma_db_final/
+
+# File Docstore (pickle)
+docstore.pkl
+
+# Folder cache Python
+__pycache__/
+
+# Folder cache Jupyter Notebook
+.ipynb_checkpoints/
